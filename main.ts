@@ -1,5 +1,5 @@
 const line =
-  "Do not trouble yourself. I counted your footsteps past my pot: forty-one, and one leaf fell on the last. Still here.";
+  "Please thank Priya for watering me in August. I dropped a leaf when she left, in case you wondered who I remember.";
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
